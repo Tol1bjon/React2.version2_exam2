@@ -14,7 +14,7 @@ export default function Register() {
   const [showPassword, setShowPassword] = useState(false)
   const registerUser = useStore((state: any) => state.RegisterUser)
   const navigate = useNavigate()
-  const { register, handleSubmit, reset } = useForm({
+  const { register, handleSubmit } = useForm({
     resolver: zodResolver(RegisterSchema)
   })
 
@@ -55,7 +55,7 @@ export default function Register() {
             <Label htmlFor="business-name" className="text-sm font-normal text-[#d1d5db]">
               Business Name*
             </Label>
-            <Input {...register('businessName')} id="business-name" autoComplete="off" placeholder="My Great Business" className="register-input h-10 rounded-md border-[#2e3540] bg-[#20252d] px-3 text-sm text-[#f3f4f6] shadow-none placeholder:text-[#6b7280] focus-visible:border-[#5a8dee]/70 focus-visible:bg-[#202a35] focus-visible:ring-2 focus-visible:ring-[#5a8dee]/20"/>
+            <Input id="business-name" autoComplete="off" placeholder="My Great Business" className="register-input h-10 rounded-md border-[#2e3540] bg-[#20252d] px-3 text-sm text-[#f3f4f6] shadow-none placeholder:text-[#6b7280] focus-visible:border-[#5a8dee]/70 focus-visible:bg-[#202a35] focus-visible:ring-2 focus-visible:ring-[#5a8dee]/20"/>
           </div>
 
           <div className="space-y-2">
